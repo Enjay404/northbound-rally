@@ -31,8 +31,8 @@
 | Файл | Назначение |
 | --- | --- |
 | [minus-34.html](minus-34.html) | Основная версия −34° для компьютера и телефона |
-| [index.html](index.html) | Ранняя версия «Северного леса» для браузера, v42 |
-| [iphone-44.html](iphone-44.html) | Тестовая сборка для iPhone, v44 |
+| [index.html](index.html) | Старый адрес v42 открывает основную версию |
+| [iphone-44.html](iphone-44.html) | Старый адрес v44 для iPhone открывает основную версию |
 
 [История изменений](https://github.com/imperatoranton/severny-les/commits/main/) · [Развитие игры](ROADMAP.md) · [Как предложить изменение](CONTRIBUTING.md)
 
