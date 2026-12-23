@@ -1,43 +1,45 @@
-# −34° · Endless Rally
+# Northbound Rally
 
-Ночная поездка по заснеженному лесу с видом из салона. В **бесконечном ралли** цель — проехать как можно дальше. В **спринте** попробуй улучшить своё время на дистанции 2,5 км.
+A nighttime drive through a snowy forest from the driver's seat. In Endless Rally, drive as far as you can. In Sprint, try to improve your time over 2.5 km.
 
-**[Играть в браузере](https://imperatoranton.github.io/severny-les/minus-34.html)** · [Страница на itch.io](https://imperatoranton.itch.io/minus-34) · [Сообщить об ошибке](https://github.com/imperatoranton/severny-les/issues/new)
+This is a fork of [−34° · Endless Rally](https://github.com/imperatoranton/severny-les), created by [imperatoranton](https://github.com/imperatoranton).
 
-![Вид из салона на заснеженную дорогу и фонарь. Мобильное управление в версии 87](drive-v87.jpg)
+[Play in your browser](https://enjay404.github.io/northbound-rally/minus-34.html) · [Original itch.io page](https://imperatoranton.itch.io/minus-34)
 
-## Запуск
+![A cockpit view of a snowy road at night, with mobile controls](drive-v87.jpg)
 
-Выбери режим и нажми **W** или экранную педаль газа. Для локальной игры открой `minus-34.html` в браузере с поддержкой WebGL 2. Сборка не требуется. Для общих таблиц рекордов нужно подключение к сети.
+## Getting started
 
-| Действие | Управление |
+Choose a mode and press W or the on-screen accelerator. To play locally, open `minus-34.html` in a browser with WebGL 2 support. No build is required. An internet connection is needed for the shared leaderboards.
+
+| Action | Control |
 | --- | --- |
-| Газ и тормоз / задний ход | W и S или ↑ и ↓ |
-| Руль | A и D или ← и → |
-| Ручник | Пробел |
-| Осмотреться | Зажать кнопку мыши и потянуть |
-| Дворники | E |
-| Скрыть или вернуть интерфейс | H |
-| Записать заезд | V |
-| Вернуться на старт | R |
-| Пауза и настройки | Esc |
+| Accelerate / brake / reverse | W and S, or Up and Down |
+| Steer | A and D, or Left and Right |
+| Handbrake | Space |
+| Look around | Hold and drag the mouse |
+| Wipers | E |
+| Hide or restore the interface | H |
+| Record a run | V |
+| Return to the start | R |
+| Pause and settings | Esc |
 
-На телефоне расположение сенсорных кнопок можно изменить в меню паузы.
+On a phone, the touch button layout can be changed in the pause menu.
 
-## Версии
+## Files and versions
 
-Игра начиналась под названием «Северный лес». Оно сохранилось в адресе репозитория и ранних версиях.
+The original game began as “Severny Les”; that name remains in the original repository address and earlier versions.
 
-| Файл | Назначение |
+| File | Purpose |
 | --- | --- |
-| [minus-34.html](minus-34.html) | Основная версия −34° для компьютера и телефона |
-| [index.html](index.html) | Старый адрес v42 открывает основную версию |
-| [iphone-44.html](iphone-44.html) | Старый адрес v44 для iPhone открывает основную версию |
+| [minus-34.html](minus-34.html) | Main version for computers and phones |
+| [index.html](index.html) | Legacy v42 address that opens the main version |
+| [iphone-44.html](iphone-44.html) | Legacy v44 iPhone address that opens the main version |
 
-[История изменений](https://github.com/imperatoranton/severny-les/commits/main/) · [Развитие игры](ROADMAP.md) · [Как предложить изменение](CONTRIBUTING.md)
+[Change history](https://github.com/imperatoranton/severny-les/commits/main/) · [Roadmap](ROADMAP.md) · [Contributing](CONTRIBUTING.md)
 
-## Использование игры
+## Credits and usage
 
-Автор проекта — [imperatoranton](https://github.com/imperatoranton). Делитесь ссылкой на игру. Форки на GitHub регулируются условиями платформы. Для размещения копии игры на другом сайте, публикации модифицированной сборки, продажи или использования оригинальных материалов в другом проекте запросите письменное разрешение правообладателя.
+Original game by imperatoranton. GitHub forks are governed by GitHub's terms. The original usage notice requests written permission from the rights holder to host a copy on another site, publish a modified build, sell it, or use original materials in another project.
 
-[Условия использования](LICENSE) · [Сторонние компоненты](THIRD_PARTY.md)
+See [LICENSE](LICENSE) and [THIRD_PARTY.md](THIRD_PARTY.md) for the original terms and third-party components.
